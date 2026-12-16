@@ -33,3 +33,10 @@ C++ / Linux 后端开发者，专注于**高并发网络编程、RPC 框架与�
   <img src="https://github-readme-stats.vercel.app/api?username=zhang-shiyang&show_icons=true&theme=transparent&hide_border=true" height="150" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zhang-shiyang&layout=compact&theme=transparent&hide_border=true" height="150" />
 </p>
+
+---
+
+### Contact
+
+[![Gmail](https://img.shields.io/badge/Gmail-zhangshiyang797%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zhangshiyang797@gmail.com)
+[![Outlook](https://img.shields.io/badge/Outlook-zhangshiyang2005%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:zhangshiyang2005@outlook.com)
