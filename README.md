@@ -20,10 +20,10 @@ C++ / Linux 后端开发者，专注于**高并发网络编程、RPC 框架与�
 
 | 项目 | 定位 | 核心技术与亮点 | 文档 |
 | :--- | :--- | :--- | :--- |
-| **[PulseNet](https://github.com/zhang-shiyang/backend-projects/tree/master/pulsenet)** | C++11 高并发主从 Reactor 网络库 | One Loop Per Thread、`epoll` + `readv` 分散读、`EMFILE` 防忙等、高水位背压、毫秒级 `TimerQueue`、非阻塞 `TcpClient` 指数退避重连、优雅退出零 fd 泄漏；实测同步 RTT 9.27 万 QPS / Pipeline 78.6 万 QPS | [架构](https://github.com/zhang-shiyang/backend-projects/blob/master/pulsenet/docs/architecture.md) · [Bug复盘](https://github.com/zhang-shiyang/backend-projects/blob/master/pulsenet/docs/bugfix-log.md) · [压测](https://github.com/zhang-shiyang/backend-projects/blob/master/pulsenet/docs/benchmark.md) |
-| **[rpc](https://github.com/zhang-shiyang/backend-projects/tree/master/RPC)** | 自研 C++ RPC 框架 | LV 长度分包协议、JSON 序列化、同步/异步/回调调用、服务注册发现与发布订阅 | [项目目录](https://github.com/zhang-shiyang/backend-projects/blob/master/%E7%9B%AE%E5%BD%95.md) |
+| **[PulseNet](https://github.com/zhang-shiyang/backend-projects/tree/master/pulsenet)** | C++11 高并发 Reactor 网络引擎 | 主从 Reactor / `SO_REUSEPORT` 多核分片 + 绑核、`readv` 分散读、`EMFILE` 防忙等、高水位背压、毫秒定时、优雅排干、无锁 Prometheus Metrics、4MB 双缓冲异步日志（9.27 万 RTT QPS / 78.6 万 Pipeline QPS / 1,035 万条/s 异步日志） | [架构](https://github.com/zhang-shiyang/backend-projects/blob/master/pulsenet/docs/architecture.md) · [Bug复盘](https://github.com/zhang-shiyang/backend-projects/blob/master/pulsenet/docs/bugfix-log.md) · [压测](https://github.com/zhang-shiyang/backend-projects/blob/master/pulsenet/docs/benchmark.md) |
+| **[rpc](https://github.com/zhang-shiyang/backend-projects/tree/master/rpc)** | 自研 C++ RPC 框架 | LV 长度分包协议、JSON 序列化、同步/异步/回调调用、服务注册发现、分布式配置中心与发布订阅 | [项目目录](https://github.com/zhang-shiyang/backend-projects/blob/master/%E7%9B%AE%E5%BD%95.md) |
+| **[GitHub Radar](https://github.com/zhang-shiyang/github-radar)** | 本地优先 GitHub 热门项目雷达 | Next.js + TypeScript + SQLite，毫秒级全站检索与自动中文摘要，本地优先架构 | [仓库主页](https://github.com/zhang-shiyang/github-radar) |
 | **[oj](https://github.com/zhang-shiyang/backend-projects/tree/master/oj)** | 负载均衡式在线判题系统 | MVC 分层、多机负载均衡调度、子进程编译运行与 CPU/内存资源隔离 | [项目目录](https://github.com/zhang-shiyang/backend-projects/blob/master/%E7%9B%AE%E5%BD%95.md) |
-| **[threadpool](https://github.com/zhang-shiyang/backend-projects/tree/master/threadpool)** | Linux 线程池组件 | 互斥锁 + 条件变量封装、任务队列调度与工作线程管理 | [项目目录](https://github.com/zhang-shiyang/backend-projects/blob/master/%E7%9B%AE%E5%BD%95.md) |
 
 ---
 
