@@ -5,6 +5,7 @@
 主导设计与实现了自研 **Pulse 微服务基础设施套件**（`PulseNet` → `PulseRPC & PulseConfig` → `PulseOJ`），覆盖从底层 epoll Reactor 网络引擎、强类型分布式 RPC 与配置中心，到基于 `seccomp-BPF` 沙箱的分布式在线判题集群全链路。
 
 ---
+
 ### Pulse Stack Architecture
 
 ```mermaid
@@ -12,6 +13,8 @@ flowchart LR
     L1["PulseNet<br/>C++11 Reactor Engine<br/>epoll · SO_REUSEPORT · Metrics"] --> L2["PulseRPC & PulseConfig<br/>Typed RPC & Governance<br/>Registry · LB · Pub/Sub · Web UI"]
     L2 --> L3["PulseOJ<br/>Distributed Judge Cluster<br/>seccomp-BPF · Async Queue"]
 ```
+
+---
 
 ### Flagship Projects
 
