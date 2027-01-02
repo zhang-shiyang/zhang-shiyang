@@ -10,7 +10,8 @@
 
 | 项目 | 角色 / 状态 | 核心贡献 |
 | :--- | :---: | :--- |
-| **[dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly)**<br>*(26k+ Stars · C++20 In-Memory DB)* | [![Merged](https://img.shields.io/badge/PR%20%239035-Merged-8957e5?style=flat-square)](https://github.com/dragonflydb/dragonfly/pull/9035)<br>**Contributor** | 修复 `BZPOPMIN`/`BZPOPMAX`/`BZMPOP` 阻塞超时解析中 `NaN`/`Inf` 及超大浮点导致的 C++ `float-cast-overflow` 未定义行为（UB），统一迁移至 `CmdArgParser` + `NotNan` + `WithinTimeoutLimit` 并补齐单测（[PR #9035](https://github.com/dragonflydb/dragonfly/pull/9035)，项目创始人 `romange` 一次性 Approve 合入） |
+| **[dragonflydb/dragonfly](https://github.com/dragonflydb/dragonfly)**<br>*(26k+ Stars · C++20 In-Memory DB)* | [![Merged](https://img.shields.io/badge/PR%20%239035-Merged-8957e5?style=flat-square)](https://github.com/dragonflydb/dragonfly/pull/9035)<br>**Contributor** | 修复 `BZPOPMIN`/`BZPOPMAX`/`BZMPOP` 阻塞超时解析中 `NaN`/`Inf` 及超大浮点导致的 C++ `float-cast-overflow` 未定义行为（UB），统一迁移至 `CmdArgParser` + `NotNan` + `WithinTimeoutLimit` 并补齐单测（[PR #9035](https://github.com/dragonflydb/dragonfly/pull/9035)，项目创始人 `romange` 亲自合入） |
+| **[ossrs/srs](https://github.com/ossrs/srs)**<br>*(26k+ Stars · C++ Realtime Media Server)* | [![Merged](https://img.shields.io/badge/PR%20%234856-Merged-8957e5?style=flat-square)](https://github.com/ossrs/srs/pull/4856)<br>**Contributor** | 修复 `SrsHlsStream::serve_exists_session` 中互斥 `else if` 死代码导致真实 fMP4 `.m3u8` 播放列表里 `init.mp4` 丢失 `?hls_ctx` 会话上下文参数的 Bug，并补齐组合回归单测（[PR #4856](https://github.com/ossrs/srs/pull/4856)，项目创始人 `winlinvip` 亲自合入） |
 
 ---
 
